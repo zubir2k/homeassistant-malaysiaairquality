@@ -23,5 +23,5 @@
   "requirements": [
     "python-apims>=0.2.2"
   ],
-  "version": "0.3.3"
+  "version": "0.3.4"
 }
