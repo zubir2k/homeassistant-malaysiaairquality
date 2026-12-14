@@ -1,4 +1,4 @@
-![APIMS](custom_components/malaysia_airquality/brand/logo.png)
+![APIMS](custom_components/malaysia_airquality/brand/logo@2x.png)
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/zubir2k/homeassistant-malaysiaairquality?style=social)](https://github.com/zubir2k/homeassistant-malaysiaairquality/stargazers)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
@@ -119,6 +119,12 @@ actions:
 | 101–200 | Unhealthy |
 | 201–300 | Very Unhealthy |
 | >300 | Hazardous |
+
+## 🗑️ Removal
+
+1. Go to **Settings > Devices & services**, select **Malaysia Air Quality**, open the three-dot menu on the entry, and click **Delete**.
+2. Open **HACS** (or **Settings > Marketplace** on HA 2026.11+), find **Malaysia Air Quality**, and select **Remove**.
+3. Restart Home Assistant.
 
 ## Notes
 - The data is a 24-hour running average of the dominant pollutant, so polling more often than every 15–30 min gains nothing.
