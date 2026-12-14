@@ -1,4 +1,4 @@
-![APIMS](custom_components/malaysia_airquality/brand/logo@2x.png)
+![APIMS](custom_components/malaysia_airquality/brand/logo.png)
 
 [![GitHub Repo stars](https://img.shields.io/github/stars/zubir2k/homeassistant-malaysiaairquality?style=social)](https://github.com/zubir2k/homeassistant-malaysiaairquality/stargazers)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
