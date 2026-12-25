@@ -1,11 +1,11 @@
 ![APIMS](custom_components/malaysia_airquality/brand/logo.png)
 
-[![GitHub Repo stars](https://img.shields.io/github/stars/zubir2k/homeassistant-malaysiaairquality?style=social)](https://github.com/zubir2k/homeassistant-malaysiaairquality/stargazers)
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
-[![hacs_badge](https://img.shields.io/badge/HACS-Integration-41BDF5.svg)](https://github.com/hacs/integration)
-![GitHub all releases](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=Download%20Count&suffix=%20installs&cacheSeconds=15600&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.malaysia_airquality.total)
-[![Buy](https://img.shields.io/badge/Belanja-Coffee-yellow.svg)](https://zubirco.de/buymecoffee)
-[![GitHub Release](https://img.shields.io/github/release/zubir2k/homeassistant-malaysiaairquality.svg)](https://github.com/zubir2k/homeassistant-malaysiaairquality/releases/)
+[![GitHub Repo stars](https://raw.githubusercontent.com/zubir2k/homeassistant-malaysiaairquality/badges/stars.svg)](https://github.com/zubir2k/homeassistant-malaysiaairquality/stargazers)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-malaysiaairquality/badges/hacs-default.svg)](https://github.com/hacs/default)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-malaysiaairquality/badges/hacs-integration.svg)](https://github.com/hacs/integration)
+[![Download Count](https://raw.githubusercontent.com/zubir2k/homeassistant-malaysiaairquality/badges/installs.svg)](https://analytics.home-assistant.io/)
+[![Buy](https://raw.githubusercontent.com/zubir2k/homeassistant-malaysiaairquality/badges/belanja-coffee.svg)](https://zubirco.de/buymecoffee)
+[![GitHub Release](https://raw.githubusercontent.com/zubir2k/homeassistant-malaysiaairquality/badges/release.svg)](https://github.com/zubir2k/homeassistant-malaysiaairquality/releases/)
 
 Air Pollutant Index (API / IPU) from the Department of Environment Malaysia's **APIMS** network in Home Assistant. It covers 66 fixed stations plus mobile units, refreshed hourly by DOE.
 
